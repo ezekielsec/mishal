@@ -1,18 +1,18 @@
-# Muhammed Mishal E
+## Muhammed Mishal E
 
-### Offensive Security Specialist
+#### Offensive Security Specialist
 
 **Portfolio:** [ezekielsec.github.io](https://ezekielsec.github.io) · **Email:** [allmightychosen@gmail.com](mailto:allmightychosen@gmail.com) · **Phone:** (+91) 98468 22566 · **Location:** India
 
 ---
 
-## Profile
+### Profile
 
 Offensive security specialist and independent researcher focused on **web and API penetration testing**, **exploit chaining**, and **security automation**. Reported critical vulnerabilities to government organizations in India and Singapore, with recognition from **CERT-In (Hall of Fame, 2025)**.
 
 ---
 
-## Technical Skills
+### Technical Skills
 
 | Category | Details |
 | :--- | :--- |
@@ -23,9 +23,9 @@ Offensive security specialist and independent researcher focused on **web and AP
 
 ---
 
-## Experience
+### Experience
 
-### Cybersecurity Engineer
+#### Cybersecurity Engineer
 
 **Dasomlre — professorfox.ai** | *India* | `Apr 2026 – Present`
 
@@ -36,7 +36,7 @@ Offensive security specialist and independent researcher focused on **web and AP
 
 ---
 
-### Offensive Security Specialist
+#### Offensive Security Specialist
 
 **ArmourMind Infotech** | *India* | `Jan 2026 – Present`
 
@@ -47,7 +47,7 @@ Offensive security specialist and independent researcher focused on **web and AP
 
 ---
 
-### Security Researcher — Responsible Disclosure
+#### Security Researcher — Responsible Disclosure
 
 **Ministry of Finance** | *India* | `Hall of Fame, 2025`
 
@@ -56,9 +56,9 @@ Offensive security specialist and independent researcher focused on **web and AP
 
 ---
 
-## Projects
+### Projects
 
-### S3SEF — Multi-Cloud Storage Endpoint Scanner
+#### S3SEF — Multi-Cloud Storage Endpoint Scanner
 
 **Python** | *Reconnaissance Automation Tool*
 
@@ -68,13 +68,13 @@ Offensive security specialist and independent researcher focused on **web and AP
 
 ---
 
-## Certifications
+### Certifications
 
 - Cisco Junior Cybersecurity Analyst
 
 ---
 
-## Awards
+### Awards
 
 - **Hall of Fame, CERT-In** — September 2025
   Recognized by India's national cybersecurity agency for a responsible disclosure that helped secure government financial services.
